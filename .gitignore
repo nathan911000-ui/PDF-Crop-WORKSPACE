@@ -1,5 +1,34 @@
+# Dependencies
+node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.dev.vars
+
+# Local development data
+.wrangler/
+**/.wrangler/
+.devcontainer/.cache/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# OS generated files
 .DS_Store
 Thumbs.db
-*.log
-.env
+
+# Editor temporary files
 .vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
